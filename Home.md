@@ -43,8 +43,11 @@ Wine allows you to launch .exe on Linux or Mac Os.
 `sudo dpkg --add-architecture i386`
 
 `sudo apt update` 
+
 `sudo apt install wine32 wine64` 
+
 `sudo apt install --install-recommends winehq-stable` 
+
 
 To run the .exe you have, do :
 
