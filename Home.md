@@ -5,5 +5,3 @@ However, most of the courses at Henallux are adapted to Windows and therefore th
 
 So with the help of Steven Sermus, we've put together a little tutorial to help you install the Windows compiler on Linux/Mac Os (actually it's mostly Steven who figured it out).
 
-
-Translated with www.DeepL.com/Translator (free version)
