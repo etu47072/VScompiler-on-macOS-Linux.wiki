@@ -17,7 +17,7 @@ sudo apt install mingw-w64
 
 Now to compile we can do this: 
 
-x86_64-w64-mingw32-gcc <file_name.c>
+`x86_64-w64-mingw32-gcc <file_name.c>`
 
 
 ## On Mac Os (also works with M1 chips)
@@ -25,14 +25,14 @@ x86_64-w64-mingw32-gcc <file_name.c>
 On Mac Os, we will use Homebrew. If you don't have Homebrew yet, install it. 
 Copy this in the terminal :
 
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 Once Homebrew is installed do :
-brew install mingw-w64
+`brew install mingw-w64`
 
 Now to compile we can do this: 
 
-x86_64-w64-mingw32-gcc <file_name.c>
+`x86_64-w64-mingw32-gcc <file_name.c>`
 
 ## Installation de Wine : 
 
