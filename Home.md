@@ -61,5 +61,5 @@ More info on how to install it here: https://wiki.winehq.org/Download
 
 Now to run the .exe, you have to do :
 
-`wine64 <file_name.exe>` 
+`wine64 <file_name.exe>`
 
