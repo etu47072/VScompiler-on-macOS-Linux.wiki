@@ -42,21 +42,21 @@ Wine allows you to launch .exe on Linux or Mac Os.
 
 `sudo dpkg --add-architecture i386`
 
-`sudo apt update`
-`sudo apt install wine32 wine64`
-`sudo apt install --install-recommends winehq-stable`
+`sudo apt update` 
+`sudo apt install wine32 wine64` 
+`sudo apt install --install-recommends winehq-stable` 
 
 To run the .exe you have, do :
 
-`wine <file_name.exe>`
+`wine <file_name.exe>` 
 
 More info on how to install it here: https://wiki.winehq.org/Download
 
 ### For Mac Os (also works with M1 chips): 
 
-`brew install --cask wine-stable`
+`brew install --cask wine-stable` 
 
 Now to run the .exe, you have to do :
 
-`wine64 <file_name.exe>`
+`wine64 <file_name.exe>` 
 
