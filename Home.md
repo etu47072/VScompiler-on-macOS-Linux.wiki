@@ -7,11 +7,11 @@ So with the help of Steven Sermus, we've put together a little tutorial to help 
 
 You can either run the installation.sh and everything will be install. Or you can install everything yourself.
 
-## On Linux :
+## Installation of the windows compiler : 
+
+### On Linux :
 
 First of all, for linux we use the APT manager package so this tutorial may not work on Arch distro for example.
-
-Installation of the windows compiler : 
 
 sudo apt install mingw-w64
 
@@ -20,7 +20,7 @@ Now to compile we can do this:
 `x86_64-w64-mingw32-gcc <file_name.c>`
 
 
-## On Mac Os (also works with M1 chips)
+### On Mac Os (also works with M1 chips)
 
 On Mac Os, we will use Homebrew. If you don't have Homebrew yet, install it. 
 Copy this in the terminal :
@@ -34,9 +34,31 @@ Now to compile we can do this:
 
 `x86_64-w64-mingw32-gcc <file_name.c>`
 
-## Installation de Wine : 
+## Installation of Wine : 
 
-Ce n’est pas tout, cette compilation va vous donner un .exe, ce qui n’est pas compatible avec Linux ou Mac Os. Il nous faut donc Wine.
+That's not all, this compilation will give you an .exe, which is not compatible with Linux or Mac Os. So we need Wine.
 
-Wine vous permet de lancer des .exe sur Linux ou Mac Os. 
+Wine allows you to launch .exe on Linux or Mac Os. 
+
+### On Linux: 
+
+`sudo dpkg --add-architecture i386`
+
+`sudo apt update`
+`sudo apt install wine32 wine64`
+`sudo apt install --install-recommends winehq-stable`
+
+To run the .exe you have, do :
+
+`wine <file_name.exe>`
+
+More info on how to install it here: https://wiki.winehq.org/Download
+
+### For Mac Os (also works with M1 chips): 
+
+`brew install --cask wine-stable`
+
+Now to run the .exe, you have to do :
+
+`wine64 <file_name.exe>`
 
